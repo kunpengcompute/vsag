@@ -1,6 +1,6 @@
 # Feature Introduction
 
-<!-- md-trans-meta sourceCommit=8085279f6cf821bce464666389b13ac09eee25ce translatedAt=2026-11-13T09:18:54.835Z pushedAt=2026-11-16T09:18:54.144Z -->
+<!-- md-trans-meta sourceCommit=3d2e0b3c1f956bedd32b9936e50d261cc879d6c3 translatedAt=2026-11-13T09:18:54.835Z pushedAt=2026-11-16T09:18:54.144Z -->
 
 This document introduces the layered architecture and algorithm principles of vsag. It covers the HGraph main indexing algorithm and core optimization features, such as RaBitQ 4-bit table lookup, Computer object pooling and reuse in the preprocessing stage, BFS graph-order base vector reordering, and batch4 distance computation for SQ8 and SQ8 Uniform, and is intended for users who need to understand the optimization features of vsag.
 
@@ -84,9 +84,9 @@ The original implementation adopts exact single-point computation with per-bit s
 
 1. Query flow of RaBitQ 4-bit table lookup
 
-    1) RaBitQFloatBuild4BitLookupTable: preprocesses the query vector and generates a lookup table in float16 format (four 16-bit floating-point numbers per group, dim/4 groups in total).
+    1. RaBitQFloatBuild4BitLookupTable: preprocesses the query vector and generates a lookup table in float16 format (four 16-bit floating-point numbers per group, dim/4 groups in total).
 
-    2) RaBitQFloatBatchBinaryIPBy4BitLookup: splits the 4-bit codes of a batch of candidate vectors into nibbles (0-15), and obtains float32 inner product scores through table lookup accumulation.
+    2. RaBitQFloatBatchBinaryIPBy4BitLookup: splits the 4-bit codes of a batch of candidate vectors into nibbles (0-15), and obtains float32 inner product scores through table lookup accumulation.
 
 2. Performance optimization ideas of the SVE path
 
