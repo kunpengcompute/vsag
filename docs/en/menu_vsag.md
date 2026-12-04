@@ -4,3 +4,4 @@
 - [Installation Guide](./installation_guide.md)
 - [Quick Start](./quick_start.md)
 - [Best Practices](./best_practices.md)
+- [FAQs](./faq.md)

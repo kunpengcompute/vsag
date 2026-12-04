@@ -1,6 +1,6 @@
 # Installation Guide
 
-<!-- md-trans-meta sourceCommit=8085279f6cf821bce464666389b13ac09eee25ce translatedAt=2026-11-13T09:18:54.835Z pushedAt=2026-11-16T09:18:54.144Z -->
+<!-- md-trans-meta sourceCommit=3d2e0b3c1f956bedd32b9936e50d261cc879d6c3 translatedAt=2026-11-13T09:18:54.835Z pushedAt=2026-11-16T09:18:54.144Z -->
 
 This document describes the build and installation procedure of vsag in verified environments, covering open-source code acquisition, patch application, and build, for users who need to install vsag on Kunpeng servers.
 

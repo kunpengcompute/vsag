@@ -1,6 +1,6 @@
 # Best Practices
 
-<!-- md-trans-meta sourceCommit=8085279f6cf821bce464666389b13ac09eee25ce translatedAt=2026-11-13T09:18:54.835Z pushedAt=2026-11-16T09:18:54.144Z -->
+<!-- md-trans-meta sourceCommit=3d2e0b3c1f956bedd32b9936e50d261cc879d6c3 translatedAt=2026-11-13T09:18:54.835Z pushedAt=2026-11-16T09:18:54.144Z -->
 
 This document describes the testing methods of the optimized vsag on the Kunpeng platform. The vsag used in testing depends on the Kunpeng optimization patch file `0001-vsag_1.0.0-optimize-rabitq_sq8.patch`. This patch file applies to the HGraph index that uses RaBitQ 1-bit coarse ranking and SQ8/SQ8 Uniform fine ranking, and contains four optimizations. For details about each optimization and its enabling conditions, see [Feature Introduction](./feature_introduction.md).
 

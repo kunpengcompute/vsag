@@ -1,14 +1,16 @@
 # Introduction to vsag
 
-<!-- md-trans-meta sourceCommit=8085279f6cf821bce464666389b13ac09eee25ce translatedAt=2026-11-13T09:18:54.835Z pushedAt=2026-11-16T09:18:54.144Z -->
+<!-- md-trans-meta sourceCommit=db2d1a240716e5d484b2f8bd533befbfe466b6c6 translatedAt=2026-11-28T06:31:47.000Z pushedAt=2026-11-28T06:31:47.000Z -->
 
 This document introduces vsag and provides entries to learning documents and release notes, for users who need to use vsag.
 
-[简体中文](./README.md)|English
+|                     |         |
+| ------------------- | ------- |
+| [简体中文](./README.md) | English |
 
 ## Latest News
 
-\[2026-12-30\]: Based on the HGraph index, vsag implements RaBitQ 4-bit table lookup, Computer object pooling and reuse in the preprocessing stage, BFS graph-order base vector reordering, and batch4 distance computation optimization for sq8 and sq8_uniform.
+[2026-12-30]: Based on the HGraph index, vsag implements RaBitQ 4-bit table lookup, Computer object pooling and reuse in the preprocessing stage, BFS graph-order base vector reordering, and batch4 distance computation optimization for sq8 and sq8_uniform.
 
 ## Project Introduction
 
@@ -39,13 +41,14 @@ For version updates of vsag, see [Release Notes](./docs/en/release_notes.md).
 
 ## Learning Documents
 
-| Resource Name | Description |
-| ------------ | ------------ |
-| [Feature Introduction](./docs/en/feature_introduction.md) | Describes the main features of vsag. |
-| [Best Practices](./docs/en/best_practices.md) | Provides the testing methods of vsag. |
-| [Installation Guide](./docs/en/installation_guide.md) | Provides detailed instructions on building vsag from source code. |
-| [Quick Start](./docs/en/quick_start.md) | Provides a quick start guide for vsag. |
-| [Release Notes](./docs/en/release_notes.md) | Provides basic information and feature updates of released vsag versions. |
+| Document                                                  | Description                                                                                 |
+| --------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| [Feature Introduction](./docs/en/feature_introduction.md) | Describes the main features of vsag.                                                        |
+| [Best Practices](./docs/en/best_practices.md)             | Provides the testing methods of vsag.                                                       |
+| [Installation Guide](./docs/en/installation_guide.md)     | Provides detailed instructions on building vsag from source code.                           |
+| [Quick Start](./docs/en/quick_start.md)                   | Provides a quick start guide for vsag.                                                      |
+| [Release Notes](./docs/en/release_notes.md)               | Provides basic information and feature updates of released vsag versions.                   |
+| [FAQs](./docs/en/faq.md)                                  | Provides answers to common questions and troubleshooting cases encountered when using vsag. |
 
 ## Disclaimer
 

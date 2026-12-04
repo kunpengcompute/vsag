@@ -1,23 +1,23 @@
 # Release Notes
 
-<!-- md-trans-meta sourceCommit=8085279f6cf821bce464666389b13ac09eee25ce translatedAt=2026-11-13T09:18:54.835Z pushedAt=2026-11-16T09:18:54.144Z -->
+<!-- md-trans-meta sourceCommit=db2d1a240716e5d484b2f8bd533befbfe466b6c6 translatedAt=2026-11-28T06:31:47.000Z pushedAt=2026-11-28T06:31:47.000Z -->
 
 ## Version Mapping
 
-### Product Version Information
+### Product Versions
 
-| Item | Content |
-| -------- | ---------------- |
-| Product Name | Kunpeng BoostKit |
-| Product Version | 26.3.0 |
-| Software Name | vsag |
-| Software Version | v1.0.0 |
+| Item             | Description          |
+| ---------------- | ---------------- |
+| Product name     | Kunpeng BoostKit |
+| Product version  | 26.3.0           |
+| Software name    | vsag             |
+| Software version | v1.0.0           |
 
-### Compatibility with the OS, Compiler, and Processor
+### OS, Compiler, and Processor
 
-| OS | CPU | Memory | Compiler |
-| -------- | ------ | ------ | ------ | 
-| openEuler 24.03 LTS SP3 | Kunpeng 950 processor | 24 x 64 GB | GCC 12.3.1 CMake>=3.22.0 |
+| OS                      | CPU                   | Memory     | Compiler                          |
+| ----------------------- | --------------------- | ---------- | --------------------------------- |
+| openEuler 24.03 LTS SP3 | Kunpeng 950 | 24 x 64 GB | GCC 12.3.1, CMake 3.22.0 or later |
 
 ## Important Notes
 
@@ -53,13 +53,14 @@ None
 
 ### v1.0.0 Documentation
 
-| Document | Description | Delivery Form |
-| -------- | -------- | -------- |
-| Feature Introduction | Describes the main features of vsag. | Open-source repository |
-| Best Practices | Provides the testing methods of vsag. | Open-source repository |
-| Installation Guide | Provides detailed instructions on building vsag from source code. | Open-source repository |
-| Quick Start | Provides a quick start guide for vsag. | Open-source repository |
-| Release Notes | Provides basic information and feature updates of released vsag versions. | Open-source repository |
+| Document             | Description                                                                                 | Delivery Form          |
+| -------------------- | ------------------------------------------------------------------------------------------- | ---------------------- |
+| Feature Introduction | Describes the main features of vsag.                                                        | Open-source repository |
+| Best Practices       | Provides the testing methods of vsag.                                                       | Open-source repository |
+| Installation Guide   | Provides detailed instructions on building vsag from source code.                           | Open-source repository |
+| Quick Start          | Provides a quick start guide for vsag.                                                      | Open-source repository |
+| Release Notes        | Provides basic information and feature updates of released vsag versions.                   | Open-source repository |
+| FAQs                 | Provides answers to common questions and troubleshooting cases encountered when using vsag. | Open-source repository |
 
 ### Obtaining Documentation
 

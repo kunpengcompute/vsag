@@ -1,6 +1,6 @@
 # Quick Start
 
-<!-- md-trans-meta sourceCommit=8085279f6cf821bce464666389b13ac09eee25ce translatedAt=2026-11-13T09:18:54.835Z pushedAt=2026-11-16T09:18:54.144Z -->
+<!-- md-trans-meta sourceCommit=3d2e0b3c1f956bedd32b9936e50d261cc879d6c3 translatedAt=2026-11-13T09:18:54.835Z pushedAt=2026-11-16T09:18:54.144Z -->
 
 See [Installation Guide](./installation_guide.md) to complete the source code installation of vsag first, and then follow the examples in this document to verify the core functions of the vsag optimized for the Kunpeng platform.
 
@@ -16,7 +16,7 @@ Compared with the standard version, the optimized version keeps the public APIs 
 
 The reason for using this version on the Kunpeng platform is that Kunpeng processors provide vector instructions such as SVE2 and dot product, and the preceding optimizations can fully utilize their vector registers and instruction-level parallel capabilities to improve distance computation throughput and reduce search latency. For testing and parameter tuning methods, see [Best Practices](./best_practices.md).
 
-## HGraph Example with RaBitQ 1-bit Coarse and SQ8 Uniform Fine Ranking Quantization
+## HGraph Example with RaBitQ 1-bit Coarse Codes and SQ8 Uniform Fine Ranking Quantization
 
 This section uses a quantized index with RaBitQ 1-bit coarse codes and SQ8 Uniform precise codes to run the HGraph graph algorithm, providing a getting started example for vsag.
 
