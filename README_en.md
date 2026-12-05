@@ -32,7 +32,8 @@ vsag/
       ├── best_practices.md                       // Best practices
       ├── installation_guide.md                   // Installation guide
       ├── quick_start.md                          // Quick start
-      └── release_notes.md                        // Release notes
+      ├── release_notes.md                        // Release notes
+      └── faq.md                                  // FAQs
 ```
 
 ## Release Notes
