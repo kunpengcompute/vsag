@@ -28,7 +28,8 @@ vsag/
       ├── best_practices.md                       // 最佳实践
       ├── installation_guide.md                   // 安装指南
       ├── quick_start.md                          // 快速入门
-      └── release_notes.md                        // 版本说明书
+      ├── release_notes.md                        // 版本说明书
+      └── faq.md                                  // 常见问题
 ```
 
 ## 版本说明
