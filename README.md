@@ -1,8 +1,8 @@
 # vsag介绍
 
-本文档介绍vsag，并提供学习文档与版本说明入口，适用于需要使用vsag的用户。
-
 简体中文|[English](./README_en.md)
+
+本文档介绍vsag，并提供学习文档与版本说明入口，适用于需要使用vsag的用户。
 
 ## 最新消息
 
@@ -20,8 +20,9 @@ vsag是蚂蚁开源的高性能C++向量索引库，用于近似最近邻搜索�
 vsag/
 ├─ 0001-vsag_1.0.0-optimize-rabitq_sq8.patch      // 优化补丁
 ├─ README.md                                      // 项目介绍
+├─ LICENSE                                        // 仓库许可证
 └── docs
-   ├── LICENSE
+   ├── LICENSE                                    // 文档许可证
    └── zh
       ├── menu_vsag.md                            // 文档目录
       ├── feature_introduction.md                 // 特性介绍
