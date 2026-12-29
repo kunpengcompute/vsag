@@ -20,15 +20,15 @@ vsag采用自上而下的分层架构，各层之间通过抽象接口解耦，�
 }}%%
 flowchart TD
     Start(("<div style='width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#ffffff'>开始</div>")):::circle
-    A["<div style='width:148px;display:flex;align-items:center;justify-content:center'>公共 API 层（include/vsag）<br/>Index / Dataset / Factory / Filter / Resource</div>"]:::blue
-    B["<div style='width:148px;display:flex;align-items:center;justify-content:center'>工厂与引擎层（src/factory）<br/>Engine / IndexRegistry：解析索引类型与JSON参数，装配资源</div>"]:::blue
-    C["<div style='width:148px;display:flex;align-items:center;justify-content:center'>索引实现层（src/index）<br/>IndexImpl&lt;T&gt;：实现公共Index接口，负责入参校验与错误转换</div>"]:::blue
-    D["<div style='width:148px;display:flex;align-items:center;justify-content:center'>算法层（src/algorithm）<br/>InnerIndexInterface派生的各索引算法（HGraph、HNSW、IVF等）</div>"]:::blue
-    E["<div style='width:148px;display:flex;align-items:center;justify-content:center'>搜索器层（src/impl/searcher）<br/>BasicSearcher / ParallelSearcher：贪心图遍历与结果堆管理</div>"]:::blue
-    F["<div style='width:148px;display:flex;align-items:center;justify-content:center'>数据单元层（src/datacell）<br/>GraphInterface：图数据　FlattenInterface：向量码表</div>"]:::blue
-    G["<div style='width:148px;display:flex;align-items:center;justify-content:center'>量化层（src/quantization）<br/>Quantizer：训练与编码　Computer：查询侧距离计算</div>"]:::blue
-    H["<div style='width:148px;display:flex;align-items:center;justify-content:center'>SIMD 计算层（src/simd）<br/>按CPU指令集（SSE/AVX2/AVX512/NEON）运行时分发计算核</div>"]:::blue
-    I["<div style='width:148px;display:flex;align-items:center;justify-content:center'>I/O 与序列化层（src/io、src/storage）<br/>BasicIo系列：内存/缓冲/异步/只读I/O　序列化框架：流式读写与Footer</div>"]:::blue
+    A["<div style='width:360px;display:flex;align-items:center;justify-content:center'>公共 API 层（include/vsag）<br/>Index / Dataset / Factory / Filter / Resource</div>"]:::blue
+    B["<div style='width:360px;display:flex;align-items:center;justify-content:center'>工厂与引擎层（src/factory）<br/>Engine / IndexRegistry：解析索引类型与JSON参数，装配资源</div>"]:::blue
+    C["<div style='width:360px;display:flex;align-items:center;justify-content:center'>索引实现层（src/index）<br/>IndexImpl&lt;T&gt;：实现公共Index接口，负责入参校验与错误转换</div>"]:::blue
+    D["<div style='width:360px;display:flex;align-items:center;justify-content:center'>算法层（src/algorithm）<br/>InnerIndexInterface派生的各索引算法（HGraph、HNSW、IVF等）</div>"]:::blue
+    E["<div style='width:360px;display:flex;align-items:center;justify-content:center'>搜索器层（src/impl/searcher）<br/>BasicSearcher / ParallelSearcher：贪心图遍历与结果堆管理</div>"]:::blue
+    F["<div style='width:360px;display:flex;align-items:center;justify-content:center'>数据单元层（src/datacell）<br/>GraphInterface：图数据　FlattenInterface：向量码表</div>"]:::blue
+    G["<div style='width:360px;display:flex;align-items:center;justify-content:center'>量化层（src/quantization）<br/>Quantizer：训练与编码　Computer：查询侧距离计算</div>"]:::blue
+    H["<div style='width:360px;display:flex;align-items:center;justify-content:center'>SIMD 计算层（src/simd）<br/>按CPU指令集（SSE/AVX2/AVX512/NEON）运行时分发计算核</div>"]:::blue
+    I["<div style='width:360px;display:flex;align-items:center;justify-content:center'>I/O 与序列化层（src/io、src/storage）<br/>BasicIo系列：内存/缓冲/异步/只读I/O　序列化框架：流式读写与Footer</div>"]:::blue
     End(("<div style='width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#ffffff'>结束</div>")):::circle
     
     classDef blue fill:#C2D5FE,stroke-width:0,rx:4px,ry:4px,color:#202329,font-family:HarmonyOS Sans SC,font-size:14px;
