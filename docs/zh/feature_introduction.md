@@ -16,7 +16,7 @@ vsag采用自上而下的分层架构，各层之间通过抽象接口解耦，�
     "lineColor": "#686D75",
     "edgeStrokeWidth": "1px"
   },
-  "flowchart": { "padding": 6, "htmlLabels": true, "useMaxWidth": false, "rankSpacing": 24, "nodeSpacing": 24 }
+  "flowchart": { "padding": 6, "htmlLabels": true, "useMaxWidth": false, "rankSpacing": 12, "nodeSpacing": 12 }
 }}%%
 flowchart TD
     Start(("<div style='width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#ffffff'>开始</div>")):::circle
