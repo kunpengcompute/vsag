@@ -16,7 +16,7 @@ vsag采用自上而下的分层架构，各层之间通过抽象接口解耦，�
     "lineColor": "#686D75",
     "edgeStrokeWidth": "1px"
   },
-  "flowchart": { "padding": 6, "htmlLabels": true, "useMaxWidth": false, "rankSpacing": 12, "nodeSpacing": 12 }
+  "flowchart": { "padding": 6, "htmlLabels": true, "useMaxWidth": false, "rankSpacing": 24, "nodeSpacing": 24 }
 }}%%
 flowchart TD
     Start(("<div style='width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#ffffff'>开始</div>")):::circle
@@ -145,7 +145,7 @@ SearchWithRequest(query)
 
 #### 算法设计
 
-索引构建完成后，底库向量的物理存储顺序取决于添加顺序，与图搜索阶段的实际访问模式不完全一致。搜索阶段从 entry_point 出发沿图边扩展，访问的向量 id 序列通常呈跳跃特征，容易降低 cache 命中率。该优化在索引反序列化完成后，根据 entry_point 和图邻接关系生成类似BFS的排列方式，并对 basic_flatten_codes、bottom_graph、route_graph、label_table 等内部 id 相关存储做一致的物理重排和 id 映射更新。重排后，图上相邻或近层节点在物理存储中更可能落在相近位置，从而改善候选 id 的空间聚集性和 cache 行利用率。
+索引构建完成后，底库向量的物理存储顺序取决于添加顺序，与图搜索阶段的实际访问模式不完全一致。搜索阶段从entry_point出发沿图边扩展，访问的向量ID序列通常呈跳跃特征，容易降低cache命中率。该优化在索引反序列化完成后，根据entry_point和图邻接关系生成类似BFS的排列方式，并对basic_flatten_codes、bottom_graph、route_graph、label_table等内部ID相关存储做一致的物理重排和ID映射更新。重排后，图上相邻或近层节点在物理存储中更可能落在相近位置，从而改善候选ID的空间聚集性和cache行利用率。
 
 #### 开启条件
 
@@ -161,7 +161,7 @@ SQ8和SQ8 Uniform距离计算路径实现batch4距离计算，以支持单查询
 
 现有的SQ8和SQ8 Uniform距离计算采用1条查询与1条底库向量计算的形式，batch4距离计算一次性加载1条查询与4条底库向量后同时计算，每次迭代只加载一次共享输入（SQ8为query/lower_bound/diff，SQ8 Uniform为query的uint8编码），4个码各自维护独立累加器，最后水平归约得到4个结果，减少重复内存读，提升指令并行度。两条路径的内部计算方式如下。
 
-- SQ8：每条码只需一次uint8零扩展为uint32->转换为float32->乘累加/乘累减的流程即可完成共享项拆分后的距离累加。
+- SQ8：每条码只需一次uint8零扩展为uint32再转换为float32再通过乘累加/乘累减的流程即可完成共享项拆分后的距离累加。
 - SQ8 Uniform：利用SVE的svdot整数点积指令直接计算uint8×uint8点积并累加到4个独立的uint32累加器，水平归约后统一做度量修正。
 
 #### 开启条件
